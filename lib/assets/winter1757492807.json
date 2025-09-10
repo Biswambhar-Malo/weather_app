@@ -1,0 +1,147 @@
+[{
+  "version": "1.0",
+  "image": {
+    "name": "/var/www/imageconvert_usr/data/www/imageconvert.org/image/public/uploadt/winter.png",
+    "format": "json",
+    "formatDescription": "The image format and characteristics",
+    "mimeType": "application/json",
+    "class": "DirectClass",
+    "geometry": {
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0
+    },
+    "resolution": {
+      "x": 37.94,
+      "y": 37.94
+    },
+    "printSize": {
+      "x": 13.495,
+      "y": 13.495
+    },
+    "units": "PixelsPerCentimeter",
+    "type": "TrueColorAlpha",
+    "endianness": "Undefined",
+    "colorspace": "sRGB",
+    "depth": 8,
+    "baseDepth": 8,
+    "channelDepth": {
+      "alpha": 8,
+      "red": 8,
+      "green": 8,
+      "blue": 8
+    },
+    "pixels": 262144,
+    "imageStatistics": {
+      "all": {
+        "min": 0,
+        "max": 255,
+        "mean": 36.2828,
+        "standardDeviation": 66.2781,
+        "kurtosis": 2.43571,
+        "skewness": 1.99003,
+        "entropy": 0.179289
+      }
+    },
+    "channelStatistics": {
+      "alpha": {
+        "min": 255,
+        "max": 0,
+        "mean": 189.338,
+        "standardDeviation": 110.657,
+        "kurtosis": -0.754707,
+        "skewness": 1.10915,
+        "entropy": 0.136442
+      },
+      "red": {
+        "min": 0,
+        "max": 103,
+        "mean": 8.03922,
+        "standardDeviation": 21.3555,
+        "kurtosis": 11.047,
+        "skewness": 3.31918,
+        "entropy": 0.196331
+      },
+      "green": {
+        "min": 0,
+        "max": 255,
+        "mean": 28.4934,
+        "standardDeviation": 58.4638,
+        "kurtosis": 2.51852,
+        "skewness": 2.01377,
+        "entropy": 0.184244
+      },
+      "blue": {
+        "min": 0,
+        "max": 255,
+        "mean": 42.937,
+        "standardDeviation": 74.6362,
+        "kurtosis": 0.173408,
+        "skewness": 1.35198,
+        "entropy": 0.200139
+      }
+    },
+    "alpha": "#00000000",
+    "renderingIntent": "Perceptual",
+    "gamma": 0.454545,
+    "chromaticity": {
+      "redPrimary": {
+        "x": 0.64,
+        "y": 0.33
+      },
+      "greenPrimary": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "bluePrimary": {
+        "x": 0.15,
+        "y": 0.06
+      },
+      "whitePrimary": {
+        "x": 0.3127,
+        "y": 0.329
+      }
+    },
+    "backgroundColor": "#FFFFFFFF",
+    "borderColor": "#DFDFDFFF",
+    "matteColor": "#BDBDBDFF",
+    "transparentColor": "#00000000",
+    "interlace": "None",
+    "intensity": "Undefined",
+    "compose": "Over",
+    "pageGeometry": {
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0
+    },
+    "dispose": "Undefined",
+    "iterations": 0,
+    "compression": "Zip",
+    "orientation": "Undefined",
+    "properties": {
+      "date:create": "2025-09-10T08:26:46+00:00",
+      "date:modify": "2025-09-10T08:26:46+00:00",
+      "png:IHDR.bit-depth-orig": "8",
+      "png:IHDR.bit_depth": "8",
+      "png:IHDR.color-type-orig": "6",
+      "png:IHDR.color_type": "6 (RGBA)",
+      "png:IHDR.interlace_method": "0 (Not interlaced)",
+      "png:IHDR.width,height": "512, 512",
+      "png:pHYs": "x_res=3794, y_res=3794, units=1",
+      "png:sRGB": "intent=0 (Perceptual Intent)",
+      "png:text": "1 tEXt/zTXt/iTXt chunks were found",
+      "signature": "592ac9224e1c04e11350d83e9f18e98403e7a9173a22de1d1085d0a6495a147d",
+      "Software": "www.inkscape.org"
+    },
+    "tainted": false,
+    "filesize": "27362B",
+    "numberPixels": "262144",
+    "pixelsPerSecond": "71.2423MB",
+    "userTime": "0.000u",
+    "elapsedTime": "0:01.003",
+    "version": "ImageMagick 6.9.11-60 Q16 x86_64 2021-01-25 https://imagemagick.org"
+  }
+}
+]
